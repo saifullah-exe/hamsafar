@@ -1,0 +1,28 @@
+# Dart/Flutter build artifacts
+build/
+.dart_tool/
+
+lib/services/consts.dart
+
+# IDE specific files
+.idea/
+.vscode/
+
+# Dependency lock file (optional, but often ignored in team projects)
+# pubspec.lock
+
+# Generated Firebase options (contains identifiers, but not secrets)
+# Some people ignore this, some commit it. Committing is easier for teams.
+# lib/firebase_options.dart
+
+# Local configuration (if you created these)
+key.properties
+local.properties
+
+# Sensitive files (if any)
+*.pem
+*.env
+
+# Operating System files
+.DS_Store
+Thumbs.db
